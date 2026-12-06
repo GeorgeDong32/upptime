@@ -1,7 +1,7 @@
 url: https://uptime.betterstack.com/api/v1/heartbeat/$HEARTBEAT_ID
 status: up
 code: 200
-responseTime: 307
-lastUpdated: 2026-12-05T04:06:59.218Z
+responseTime: 226
+lastUpdated: 2026-12-06T03:43:36.189Z
 startTime: 2024-01-18T10:23:51.706Z
 generator: Upptime <https://github.com/upptime/upptime>
